@@ -1,0 +1,44 @@
+Software Testing
+
+Eshte procesi qe perdoret per te kontrolluar nese programi funksionon sic duhet
+dhe  permbush kerkesat qe kane perdoruesit ose klientet. Sigurunon qe nuk ka gabime ose bugs
+
+Units tests -> Testojne ojese te vogla te kodit, zakonisht funksione ose metoda individuale
+psh kontrollo nese funskioni sum(2,3) kthen 5
+i ben vet programuesi
+
+Integration testing -> teston bashkounumin midis disa moduleve ose pjeseve t kodit
+psh nese nje modul llogarit totalin mbi disa llogari dhe i ruan ne databaze, teston nese
+lidhja me databze , pra ruajtja e te dhenave eshte ne rregull
+
+System testing -> teston te gjithe sistemin si ne te tere
+zakonisht e bejne testuesat (QA engineers)
+
+Acceptance testing -> jane teste qe behen per te pare nese eshte gati per perdorim applicationi
+
+Rregulli FIRST tregon se si duhet te jene testet e mira
+F-fast->duhet te ekzekutohet shpejt edhe mos te ngadalesoje aplikacionin
+I-independent -> cdo test duhet te funksionoj me vete pa u varur nga testet e tjera
+R-repeatable->duhet te japi te njetin rezulat sa here qe ekzekutohet
+S-self checking-> duhet te tergoje vet nese kalon apo deshton
+T-thorough ose i plote -> testi kontrollon te gjitha rastet e mundshme
+edhe happypath por edhe edge cases
+
+nese kemi nfunsk qe shton 2 numra
+happy path -> rasti normal ku gjitcka shkon sic duhet 2+3=5
+edge cases:
+1. -2, -3 -> -5
+2. vleren max , 1 => rast overflow
+nese kam nje funks qe pret shumen e 2 integer ku njeri nga ata
+merr vleren max, ku int ruan vlera nga -2 mil deri + 2mil jep error dhe
+thot qe eshte overflow dhe testi do ishte qe mos te kalonte kufirin e caktuar
+
+H2 eshte nje databze e lehte qe ruhet ne kujtese ose file lokal
+
+Mockito eshte nje tool qe perdoret bashk m junit per te bere testime sa me reale
+dhe efikase
+Perdoret per te krijuar objekte fake(mocks)
+dhe simulon sjelljen e klasave te tjera gjate testimit
+
+eshte i dobishem sepse:
+klasa qe po testojme mund t varet nga klasa te tjera ose api ose databaze
